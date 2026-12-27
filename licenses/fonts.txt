@@ -1,0 +1,4 @@
+Tower-Serif.ttf / Tower-Sans.ttf are renamed subsets (only the characters shown on screen) of
+Noto Serif SC and Noto Sans SC, licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+Copyright 2017-2023 Adobe (Noto Serif SC); 2014-2021 Adobe, with Reserved Font Name Source (Noto Sans SC).
